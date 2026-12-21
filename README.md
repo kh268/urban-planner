@@ -5,6 +5,9 @@
 It combines **satellite data**, **AI-driven indicators**, and **interactive maps** to visualize the interactions between vegetation, air quality, and heat islands within cities. This tool helps urban planners and researchers evaluate the sustainability of urban environments.
 
 ---
+## Demo
+
+[Bay Area Environmental Dashboard](https://lock-score-35984225.figma.site)
 
 ## Features
 
